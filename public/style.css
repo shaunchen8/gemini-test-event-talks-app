@@ -1,0 +1,210 @@
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --light-bg: #f8f9fa;
+    --dark-text: #343a40;
+    --border-color: #dee2e6;
+    --talk-bg: #ffffff;
+    --break-bg: #e9ecef;
+    --active-filter-bg: var(--primary-color);
+    --active-filter-text: #ffffff;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--light-bg);
+    color: var(--dark-text);
+    line-height: 1.6;
+}
+
+.event-header {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 2rem 1rem;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.event-header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+.event-header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+.filters {
+    background-color: var(--talk-bg);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    margin-bottom: 30px;
+}
+
+.filters h2 {
+    margin-top: 0;
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.category-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filter-button {
+    background-color: #f0f0f0;
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.filter-button:hover {
+    background-color: #e2e6ea;
+    border-color: var(--secondary-color);
+}
+
+.filter-button.active {
+    background-color: var(--active-filter-bg);
+    color: var(--active-filter-text);
+    border-color: var(--active-filter-bg);
+    font-weight: bold;
+}
+
+.schedule-section {
+    background-color: var(--talk-bg);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.schedule-section h2 {
+    margin-top: 0;
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.schedule-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Single column for simplicity */
+    gap: 20px;
+}
+
+.talk-card, .break-card {
+    background-color: var(--talk-bg);
+    border: 1px solid var(--border-color);
+    border-left: 5px solid var(--primary-color);
+    border-radius: 8px;
+    padding: 1rem 1.5rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease-in-out;
+}
+
+.talk-card:hover {
+    transform: translateY(-5px);
+}
+
+.break-card {
+    background-color: var(--break-bg);
+    border-left: 5px solid var(--secondary-color);
+    text-align: center;
+    font-style: italic;
+    color: var(--secondary-color);
+}
+
+.talk-card .time, .break-card .time {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.break-card .time {
+    color: var(--secondary-color);
+}
+
+.talk-card h3 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    color: var(--dark-text);
+    font-size: 1.3rem;
+}
+
+.talk-card .speakers {
+    font-style: italic;
+    color: var(--secondary-color);
+    margin-bottom: 0.8rem;
+    font-size: 0.95rem;
+}
+
+.talk-card .categories {
+    margin-bottom: 0.8rem;
+}
+
+.talk-card .category-tag {
+    display: inline-block;
+    background-color: #e0f7fa;
+    color: #00796b;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    margin-right: 5px;
+    margin-bottom: 5px;
+}
+
+.talk-card .description {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .event-header h1 {
+        font-size: 2rem;
+    }
+
+    .container {
+        margin: 10px auto;
+    }
+
+    .filters, .schedule-section {
+        padding: 1rem;
+    }
+
+    .filter-button {
+        padding: 6px 12px;
+        font-size: 0.85rem;
+    }
+
+    .talk-card, .break-card {
+        padding: 0.8rem 1rem;
+    }
+
+    .talk-card .time, .break-card .time {
+        font-size: 1rem;
+    }
+
+    .talk-card h3 {
+        font-size: 1.2rem;
+    }
+}

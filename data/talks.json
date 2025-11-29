@@ -1,0 +1,102 @@
+[
+  {
+    "id": "talk1",
+    "title": "The Future of WebAssembly",
+    "speakers": ["Alice Johnson"],
+    "categories": ["Web Development", "Performance"],
+    "duration": 60,
+    "description": "An in-depth look at WebAssembly's current capabilities and its potential to revolutionize web applications.",
+    "startTime": "10:00 AM",
+    "endTime": "11:00 AM"
+  },
+  {
+    "id": "break1",
+    "title": "Transition Break",
+    "type": "break",
+    "duration": 10,
+    "startTime": "11:00 AM",
+    "endTime": "11:10 AM"
+  },
+  {
+    "id": "talk2",
+    "title": "Machine Learning in the Browser",
+    "speakers": ["Bob Smith"],
+    "categories": ["Machine Learning", "Web Development", "AI"],
+    "duration": 60,
+    "description": "Explore techniques and libraries for running machine learning models directly within web browsers.",
+    "startTime": "11:10 AM",
+    "endTime": "12:10 PM"
+  },
+  {
+    "id": "break2",
+    "title": "Transition Break",
+    "type": "break",
+    "duration": 10,
+    "startTime": "12:10 PM",
+    "endTime": "12:20 PM"
+  },
+  {
+    "id": "talk3",
+    "title": "Container Orchestration with Kubernetes",
+    "speakers": ["Charlie Brown", "Diana Prince"],
+    "categories": ["DevOps", "Cloud", "Containers"],
+    "duration": 60,
+    "description": "A practical guide to deploying and managing containerized applications at scale using Kubernetes.",
+    "startTime": "12:20 PM",
+    "endTime": "01:20 PM"
+  },
+  {
+    "id": "lunch",
+    "title": "Lunch Break",
+    "type": "break",
+    "duration": 60,
+    "startTime": "01:20 PM",
+    "endTime": "02:20 PM"
+  },
+  {
+    "id": "talk4",
+    "title": "Advanced JavaScript Patterns",
+    "speakers": ["Eve Davis"],
+    "categories": ["Web Development", "Programming"],
+    "duration": 60,
+    "description": "Dive deep into modern JavaScript patterns and best practices for building robust and scalable applications.",
+    "startTime": "02:20 PM",
+    "endTime": "03:20 PM"
+  },
+  {
+    "id": "break3",
+    "title": "Transition Break",
+    "type": "break",
+    "duration": 10,
+    "startTime": "03:20 PM",
+    "endTime": "03:30 PM"
+  },
+  {
+    "id": "talk5",
+    "title": "Securing Your API Gateway",
+    "speakers": ["Frank White"],
+    "categories": ["Security", "Backend", "API"],
+    "duration": 60,
+    "description": "Learn essential strategies and tools for protecting your API endpoints from common threats.",
+    "startTime": "03:30 PM",
+    "endTime": "04:30 PM"
+  },
+  {
+    "id": "break4",
+    "title": "Transition Break",
+    "type": "break",
+    "duration": 10,
+    "startTime": "04:30 PM",
+    "endTime": "04:40 PM"
+  },
+  {
+    "id": "talk6",
+    "title": "Demystifying Quantum Computing",
+    "speakers": ["Grace Lee"],
+    "categories": ["Quantum Computing", "Future Tech", "Research"],
+    "duration": 60,
+    "description": "An accessible introduction to the principles of quantum computing and its potential impact.",
+    "startTime": "04:40 PM",
+    "endTime": "05:40 PM"
+  }
+]
